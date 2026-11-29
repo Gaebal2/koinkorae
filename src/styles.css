@@ -1391,5 +1391,7 @@ button:disabled { opacity: .55; }
 .feed-video { margin: 12px 0; overflow: hidden; border-radius: 14px; background: #111b30; }
 .feed-video iframe, .feed-video-play { display: block; width: 100%; aspect-ratio: 16 / 9; min-height: 200px; border: 0; }
 .feed-video-play { display: flex; align-items: center; justify-content: center; gap: 12px; color: #fff; background: radial-gradient(ellipse at top, #294665, #111b30); cursor: pointer; font: inherit; }
-.feed-video-play span { display: grid; place-items: center; width: 52px; height: 38px; border-radius: 12px; background: #e42b35; }
+.feed-video-play { position: relative; }
+.feed-video-play img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.feed-video-play span { position: relative; display: grid; place-items: center; width: 52px; height: 38px; border-radius: 12px; background: #e42b35; }
 .feed-video > a { display: block; padding: 10px 14px; color: #d5e8ff; font-size: 12px; }
