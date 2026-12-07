@@ -1,4 +1,15 @@
 {
+  "PSL 채굴에도 직접 참여할 수 있어요.": {
+    "en": "You can also take part in PSL mining directly.",
+    "zh-CN": "你也可以直接参与 PSL 挖矿。",
+    "zh-TW": "你也可以直接參與 PSL 挖礦。",
+    "vi": "Bạn cũng có thể trực tiếp tham gia đào PSL.",
+    "id": "Anda juga bisa ikut menambang PSL secara langsung.",
+    "hi": "आप PSL माइनिंग में सीधे भी भाग ले सकते हैं।",
+    "fil": "Maaari ka ring direktang lumahok sa pagmimina ng PSL.",
+    "ja": "PSLのマイニングにも直接参加できます。",
+    "de": "Du kannst auch direkt am PSL-Mining teilnehmen."
+  },
   "{0} 미션 안내": {
     "en": "{0} mission details",
     "zh-CN": "{0}任务说明",

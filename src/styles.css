@@ -1394,4 +1394,5 @@ button:disabled { opacity: .55; }
 .feed-video-play { position: relative; }
 .feed-video-play img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
 .feed-video-play span { position: relative; display: grid; place-items: center; width: 52px; height: 38px; border-radius: 12px; background: #e42b35; }
+.home-page .feed-video-play span { display: none; }
 .feed-video > a { display: block; padding: 10px 14px; color: #d5e8ff; font-size: 12px; }
